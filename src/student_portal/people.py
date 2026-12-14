@@ -1,4 +1,3 @@
-
 """Учасники навчального процесу."""
 
 from abc import ABC, abstractmethod

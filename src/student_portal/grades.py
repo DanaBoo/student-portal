@@ -1,4 +1,3 @@
-
 """Оцінки та шкала ECTS."""
 
 from dataclasses import dataclass, field
@@ -44,8 +43,7 @@ class Grade:
     def __post_init__(self) -> None:
         if not MIN_SCORE <= self.score <= MAX_SCORE:
             raise InvalidGradeError(
-                f"оцінка має бути від {MIN_SCORE} до {MAX_SCORE}, "
-                f"отримано {self.score}"
+                f"оцінка має бути від {MIN_SCORE} до {MAX_SCORE}, отримано {self.score}"
             )
 
     @property
