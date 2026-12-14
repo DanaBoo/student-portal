@@ -1,2 +1,3 @@
-def main() -> None:
-    print("Hello from student-portal!")
+from student_portal.cli import main
+
+__all__ = ["main"]
